@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+# never commit face data or credentials
+*.npz
+*.bin
+data/
+*.log
+
+# local tools / secrets
+.env
+.claude/
+*.dll
+*.exe
