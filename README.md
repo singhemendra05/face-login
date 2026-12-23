@@ -19,6 +19,7 @@ the whole time**. Whichever succeeds first signs you in.
 ---
 
 ## Table of contents
+- [Easy install (beta)](#easy-install-beta)
 - [How it looks](#how-it-looks)
 - [How it works](#how-it-works)
 - [Recognition and liveness](#recognition-and-liveness)
@@ -34,6 +35,21 @@ the whole time**. Whichever succeeds first signs you in.
 - [Configuration](#configuration)
 - [Uninstall](#uninstall)
 - [Credits](#credits)
+
+---
+
+## Easy install (beta)
+
+No Python or compiler needed. To build it yourself instead, see [Build](#build).
+
+1. Download the zip from the [beta release](https://github.com/singhemendra05/face-login/releases/tag/v0.1.0-beta) and unzip the whole folder.
+2. On a Windows account that is an administrator, double-click `Install.bat` and choose **Yes**.
+3. In Setup: **Enroll my face**, **Test face check**, **Save my Windows password**, then **Turn face login ON**.
+4. Press **Win + L** and look at the camera.
+
+This is a beta and has not been tested on many laptops, so keep your password or PIN. The app is
+not signed, so Windows may show a warning. Your Windows password is stored encrypted on your PC,
+but an administrator of that PC could still recover it.
 
 ---
 
