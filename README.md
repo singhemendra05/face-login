@@ -231,6 +231,8 @@ Requirements:
   (named `pyembed.zip`), both placed in `%LOCALAPPDATA%\FaceLoginBuild`
 
 ```powershell
+git clone https://github.com/singhemendra05/face-login
+cd face-login
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 powershell -ExecutionPolicy Bypass -File build.ps1      # → dist\FaceLogin
